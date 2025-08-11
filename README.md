@@ -8,9 +8,9 @@ productivity, and overall well-being. Educational institutions, counselors, and 
 increasingly seeking data-driven strategies to address this issue. 
 Your mission as a Data Analyst in a Mental Wellness Research Team is to analyze student 
 social media usage patterns, explore demographic influences, and uncover trends that can 
-guide awareness campaigns and digital detox programs. 
-�
-�
+guide awareness campaigns and digital detox programs. <br>
+�<br>
+�<br>
  Objective: <br>
  
 Use Python (with Pandas, NumPy, Matplotlib, etc.) to explore the dataset and derive meaningful 
